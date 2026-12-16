@@ -1,6 +1,6 @@
 # Login AlertX Distribution Repository
 
-[![Latest Release](https://img.shields.io/badge/Release-v4.4.1-blue.svg)](https://github.com/vishwas-r/login-alertx-dist)
+[![Latest Release](https://img.shields.io/badge/Release-v4.5.0-blue.svg)](https://github.com/vishwas-r/login-alertx-dist)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-lightgrey.svg)](https://github.com/vishwas-r/login-alertx-dist)
 [![Runtime](https://img.shields.io/badge/.NET-10.0-512BD4.svg)](https://dotnet.microsoft.com/)
 [![License](https://img.shields.io/badge/License-Proprietary-red.svg)](#license)
@@ -36,25 +36,25 @@ Optimized for headless servers, cloud infrastructure, and remote environments.
 
 ---
 
-## Latest Release: v4.4.1
+## Latest Release: v4.5.0
 
-Release Date: November 11, 2026
+Release Date: December 16, 2026
 
 ### Desktop Edition Packages
 
 | Platform | Architecture | Package Format | Download Link | SHA-256 Checksum |
 |---|---|---|---|---|
-| Windows | x64 / ARM64 | Installer (`.exe`) | [Download](https://github.com/vishwas-r/login-alertx-dist/releases/download/v4.4.1/loginalertx-setup-v4.4.1.exe) | `dd4abdb1f9266921b204f15412a37e4cb2a4e81649aaeb52b8318b65867ff794` |
-| Linux | x64 | Debian / Ubuntu (`.deb`) | [Download](https://github.com/vishwas-r/login-alertx-dist/releases/download/v4.4.1/loginalertx-setup-v4.4.1.deb) | `ecd5f80d1e6aa4a0159d4ff4ecf1ad276966261d95c60967260aa06134b96eb5` |
-| Linux | x64 | Portable Archive (`.tar.gz`) | [Download](https://github.com/vishwas-r/login-alertx-dist/releases/download/v4.4.1/loginalertx-setup-v4.4.1.tar.gz) | `822fb5b841ab05e68936f0c228f0d39df663bb143c84d2301fc87ee3b3d5a7d3` |
+| Windows | x64 / ARM64 | Installer (`.exe`) | [Download](https://github.com/vishwas-r/login-alertx-dist/releases/download/v4.5.0/loginalertx-setup-v4.5.0.exe) | `3f7b4bc136feb74c03a2ca79366c25d6a118e03d572807de5f7441cc76405152` |
+| Linux | x64 | Debian / Ubuntu (`.deb`) | [Download](https://github.com/vishwas-r/login-alertx-dist/releases/download/v4.5.0/loginalertx-setup-v4.5.0.deb) | `9116c5820107959f77087d3c7237c8cf8675ffd5cc9b9357dd899fbc38b333be` |
+| Linux | x64 | Portable Archive (`.tar.gz`) | [Download](https://github.com/vishwas-r/login-alertx-dist/releases/download/v4.5.0/loginalertx-setup-v4.5.0.tar.gz) | `899b79987bee6cdf2ffdec0c49c9b60579318b647da26afb90f923562f9bc958` |
 
 ### Server Edition Packages
 
 | Platform | Architecture | Package Format | Download Link | SHA-256 Checksum |
 |---|---|---|---|---|
-| Windows | x64 / ARM64 | Installer (`.exe`) | [Download](https://github.com/vishwas-r/login-alertx-dist/releases/download/v4.4.1/loginalertx-server-setup-v4.4.1.exe) | `f21ea7932ef9d56aafbacf70172f99947a349aaf708aa2df429ab902ac0e0bce` |
-| Linux | x64 | Debian / Ubuntu (`.deb`) | [Download](https://github.com/vishwas-r/login-alertx-dist/releases/download/v4.4.1/loginalertx-server-setup-v4.4.1.deb) | `3dd1a8a1d3c1966593d34d95ed5728e393a98eef4754afd0436efa1c83a34294` |
-| Linux | x64 | Portable Archive (`.tar.gz`) | [Download](https://github.com/vishwas-r/login-alertx-dist/releases/download/v4.4.1/loginalertx-server-setup-v4.4.1.tar.gz) | `bf85e0329118a054b06cc4c0f658a8957095c9aee72e4ac07970798ad4230245` |
+| Windows | x64 / ARM64 | Installer (`.exe`) | [Download](https://github.com/vishwas-r/login-alertx-dist/releases/download/v4.5.0/loginalertx-server-setup-v4.5.0.exe) | `5229cb76262bed2cdd5662152f5165c37c7e07d60ae63c3ad655e30e4e2e211c` |
+| Linux | x64 | Debian / Ubuntu (`.deb`) | [Download](https://github.com/vishwas-r/login-alertx-dist/releases/download/v4.5.0/loginalertx-server-setup-v4.5.0.deb) | `6b29c47e9ce7992fdf600ca5a017ca9f628fad17ba241c5471180f6c7a0603c2` |
+| Linux | x64 | Portable Archive (`.tar.gz`) | [Download](https://github.com/vishwas-r/login-alertx-dist/releases/download/v4.5.0/loginalertx-server-setup-v4.5.0.tar.gz) | `fcaf682d5656e7ec3d8e7cb28927dc2e91027573c4790943fe7dfa88418f0b13` |
 
 ---
 
@@ -62,6 +62,7 @@ Release Date: November 11, 2026
 
 | Version | Release Date | Desktop Packages | Server Packages | Release Focus |
 |---|---|---|---|---|
+| **v4.5.0** | 2026-12-16 | [EXE](https://github.com/vishwas-r/login-alertx-dist/releases/download/v4.5.0/loginalertx-setup-v4.5.0.exe) \| [DEB](https://github.com/vishwas-r/login-alertx-dist/releases/download/v4.5.0/loginalertx-setup-v4.5.0.deb) \| [TAR](https://github.com/vishwas-r/login-alertx-dist/releases/download/v4.5.0/loginalertx-setup-v4.5.0.tar.gz) | [EXE](https://github.com/vishwas-r/login-alertx-dist/releases/download/v4.5.0/loginalertx-server-setup-v4.5.0.exe) \| [DEB](https://github.com/vishwas-r/login-alertx-dist/releases/download/v4.5.0/loginalertx-server-setup-v4.5.0.deb) \| [TAR](https://github.com/vishwas-r/login-alertx-dist/releases/download/v4.5.0/loginalertx-server-setup-v4.5.0.tar.gz) | Per-channel event routing (Simple & Advanced modes), unified Routing Matrix, event severity filters, per-account channel mapping, per-channel/plugin quiet hours & retry policies, channel priority & escalation, alert cooldown/deduplication, seconds/minutes brute-force window, trial Push/WhatsApp demo credits, and Telegram progressive media capture fix |
 | **v4.4.1** | 2026-11-11 | [EXE](https://github.com/vishwas-r/login-alertx-dist/releases/download/v4.4.1/loginalertx-setup-v4.4.1.exe) \| [DEB](https://github.com/vishwas-r/login-alertx-dist/releases/download/v4.4.1/loginalertx-setup-v4.4.1.deb) \| [TAR](https://github.com/vishwas-r/login-alertx-dist/releases/download/v4.4.1/loginalertx-setup-v4.4.1.tar.gz) | [EXE](https://github.com/vishwas-r/login-alertx-dist/releases/download/v4.4.1/loginalertx-server-setup-v4.4.1.exe) \| [DEB](https://github.com/vishwas-r/login-alertx-dist/releases/download/v4.4.1/loginalertx-server-setup-v4.4.1.deb) \| [TAR](https://github.com/vishwas-r/login-alertx-dist/releases/download/v4.4.1/loginalertx-server-setup-v4.4.1.tar.gz) | Media attachments fix for standard user accounts, companion app QR/email linking fix, push credit counting fix per device, built-in CLI man command, Linux man pages |
 | **v4.4.0** | 2026-10-31 | [EXE](https://github.com/vishwas-r/login-alertx-dist/releases/download/v4.4.0/loginalertx-setup-v4.4.1.exe) \| [DEB](https://github.com/vishwas-r/login-alertx-dist/releases/download/v4.4.0/loginalertx-setup-v4.4.1.deb) \| [TAR](https://github.com/vishwas-r/login-alertx-dist/releases/download/v4.4.0/loginalertx-setup-v4.4.1.tar.gz) | [EXE](https://github.com/vishwas-r/login-alertx-dist/releases/download/v4.4.0/loginalertx-server-setup-v4.4.0.exe) \| [DEB](https://github.com/vishwas-r/login-alertx-dist/releases/download/v4.4.0/loginalertx-server-setup-v4.4.0.deb) \| [TAR](https://github.com/vishwas-r/login-alertx-dist/releases/download/v4.4.0/loginalertx-server-setup-v4.4.0.tar.gz) | Telegram native integration, WhatsApp Computer Name alerts, HMAC-signed payloads, public IP fix, smart duplicate suppression, security patch (Pkcs CVE) |
 | **v4.3.1** | 2026-10-23 | [EXE](https://github.com/vishwas-r/login-alertx-dist/releases/download/v4.3.1/loginalertx-setup-v4.4.1.exe) \| [DEB](https://github.com/vishwas-r/login-alertx-dist/releases/download/v4.3.1/loginalertx-setup-v4.4.1.deb) \| [TAR](https://github.com/vishwas-r/login-alertx-dist/releases/download/v4.3.1/loginalertx-setup-v4.4.1.tar.gz) | [EXE](https://github.com/vishwas-r/login-alertx-dist/releases/download/v4.3.1/loginalertx-server-setup-v4.3.1.exe) \| [DEB](https://github.com/vishwas-r/login-alertx-dist/releases/download/v4.3.1/loginalertx-server-setup-v4.3.1.deb) \| [TAR](https://github.com/vishwas-r/login-alertx-dist/releases/download/v4.3.1/loginalertx-server-setup-v4.3.1.tar.gz) | Multi-recipient email alerts, automated audit policy verification, delivery health diagnostics, Windows failed login fix, and Linux CLI startup fix |
@@ -81,13 +82,13 @@ Release Date: November 11, 2026
 Run the executable installer with administrative privileges:
 
 ```cmd
-loginalertx-setup-v4.4.1.exe
+loginalertx-setup-v4.5.0.exe
 ```
 
 For silent enterprise deployments:
 
 ```cmd
-loginalertx-setup-v4.4.1.exe /VERYSILENT /NORESTART
+loginalertx-setup-v4.5.0.exe /VERYSILENT /NORESTART
 ```
 
 ### Linux (Debian / Ubuntu)
@@ -95,7 +96,7 @@ loginalertx-setup-v4.4.1.exe /VERYSILENT /NORESTART
 Install using the Debian package manager:
 
 ```bash
-sudo dpkg -i loginalertx-setup-v4.4.1.deb
+sudo dpkg -i loginalertx-setup-v4.5.0.deb
 sudo apt-get install -f
 ```
 
@@ -110,7 +111,7 @@ sudo systemctl status loginalertx
 Extract the `.tar.gz` package to the desired destination:
 
 ```bash
-sudo tar -xzf loginalertx-setup-v4.4.1.tar.gz -C /opt/loginalertx
+sudo tar -xzf loginalertx-setup-v4.5.0.tar.gz -C /opt/loginalertx
 cd /opt/loginalertx
 sudo ./install.sh
 ```
@@ -124,13 +125,13 @@ To verify the integrity of downloaded binaries, compare the computed SHA-256 che
 ### Windows (PowerShell)
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\loginalertx-setup-v4.4.1.exe
+Get-FileHash -Algorithm SHA256 .\loginalertx-setup-v4.5.0.exe
 ```
 
 ### Linux / macOS
 
 ```bash
-sha256sum loginalertx-setup-v4.4.1.deb
+sha256sum loginalertx-setup-v4.5.0.deb
 ```
 
 ---
